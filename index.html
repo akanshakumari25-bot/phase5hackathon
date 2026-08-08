@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>Student Task Manager</h1>
+        <p>Manage your tasks and track your progress</p>
+    </header>
+
+    <div class="container">
+        <!-- Stats Dashboard -->
+        <div class="stats-container">
+            <div class="stat-card">
+                <h3>Total</h3>
+                <p id="total-count" class="count-blue">0</p>
+            </div>
+            <div class="stat-card">
+                <h3>Completed</h3>
+                <p id="completed-count" class="count-blue">0</p>
+            </div>
+            <div class="stat-card">
+                <h3>Pending</h3>
+                <p id="pending-count" class="count-blue">0</p>
+            </div>
+        </div>
+
+        <!-- Add Task Form -->
+        <form id="task-form" class="card">
+            <input type="text" id="task-title" placeholder="Task title" required>
+            <textarea id="task-desc" placeholder="Description" rows="3"></textarea>
+            
+            <select id="task-priority">
+                <option value="High">High</option>
+                <option value="Medium">Medium</option>
+                <option value="Low">Low</option>
+            </select>
+
+            <select id="task-category">
+                <option value="DSA">DSA</option>
+                <option value="Web Dev">Web Dev</option>
+                <option value="Core Subjects">Core Subjects</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <input type="date" id="task-deadline">
+
+            <button type="submit" id="add-btn">Add Task</button>
+        </form>
+
+        <!-- Search Bar -->
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Search tasks...">
+        </div>
+
+        <!-- Task List Container -->
+        <div id="task-list"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

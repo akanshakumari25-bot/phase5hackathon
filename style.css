@@ -1,0 +1,200 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f7fc;
+    color: #333;
+}
+
+.header {
+    background-color: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+.header h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.container {
+    width: 100%;
+    max-width: 800px;
+    margin: -1.5rem auto 2rem;
+    padding: 0 1rem;
+}
+
+.stats-container {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.stat-card {
+    flex: 1;
+    background: white;
+    padding: 1rem;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.stat-card h3 {
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 0.5rem;
+}
+
+.count-blue {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+.card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    margin-bottom: 1.5rem;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 0.6rem 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    outline: none;
+}
+
+input:focus, textarea:focus, select:focus {
+    border-color: #2563eb;
+}
+
+#add-btn {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 0.75rem;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 0.5rem;
+    width: 100%;
+}
+
+#add-btn:hover {
+    background-color: #1d4ed8;
+}
+
+.search-container {
+    margin-bottom: 1rem;
+}
+
+.task-item {
+    background: white;
+    padding: 1.2rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    word-break: break-word;
+}
+
+.task-item.completed {
+    border-left: 5px solid #10b981;
+    opacity: 0.8;
+}
+
+.task-item h3 {
+    margin-bottom: 0.5rem;
+    font-size: 1.2rem;
+}
+
+.task-details p {
+    font-size: 0.9rem;
+    color: #4b5563;
+    margin-bottom: 0.3rem;
+}
+
+.action-btns {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 0.8rem;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.btn-complete {
+    background-color: #2563eb;
+}
+
+.btn-complete.done {
+    background-color: #10b981;
+}
+
+.btn-delete {
+    background-color: #ef4444;
+}
+
+/* ==========================================
+   RESPONSIVE MEDIA QUERIES
+   ========================================== */
+
+/* Mobile Devices (600px se chhoti screens ke liye) */
+@media (max-width: 600px) {
+    .header h1 {
+        font-size: 1.5rem;
+    }
+
+    .container {
+        margin-top: -1rem;
+        padding: 0 0.75rem;
+    }
+
+    /* Stats Cards ko vertically stack karne ke liye */
+    .stats-container {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+
+    .stat-card {
+        padding: 0.8rem;
+    }
+
+    .count-blue {
+        font-size: 1.5rem;
+    }
+
+    .card {
+        padding: 1rem;
+    }
+
+    /* Mobile par buttons full-width ho jayenge */
+    .action-btns {
+        flex-direction: column;
+    }
+
+    .action-btns .btn {
+        width: 100%;
+        text-align: center;
+    }
+}
